@@ -85,12 +85,19 @@ print("\n----- Part 4: Indexing ----")
 # print("First letter: " + first + " Second letter: " + second + " Last letter: " + last)
 
 #word = "Python"
-word = input("First name? ")
-middle = word[len(word) // 2]
-print(middle)
+# word = input("First name? ")
+# middle = word[len(word) // 2]
+# print(middle)
 
-destination = "Eiffel Tower"
-print(destination[0] + " " + destination[7])
+# destination = "Eiffel Tower"
+# print(destination[0] + " " + destination[7])
 
-name = "Ryan"
-print(name[len(name) - 1])          # IndexError
+# name = "Ryan"
+# print(name[len(name) - 1])          # IndexError
+
+
+# UNICODE examples - Ctrl + Command + Space Bar
+print(chr(127930))
+print(ord("⛄"))      # ☃️
+print(chr(9733))      # ★
+print(ord("★"))
